@@ -32,20 +32,31 @@ A simple, private tracker for people looking for work. Log every application, mo
 - **Details panel**: change status, log calls and interview notes, see the full activity history, mark a next step done
 - **Backup & restore**: download a `.json` backup and restore it on any device (merge or replace)
 - **CSV export** for Excel or Google Sheets
-- Light and dark mode, mobile layout, keyboard shortcuts (`N` new, `/` search, `Esc` close)
+- Light and dark mode, works on phone and computer
 
-## Use it
-| Option | How |
+## Open the app
+| Where | How |
 |---|---|
-| **Online (recommended)** | Open **[https://eronik91.github.io/JobTrail/](https://eronik91.github.io/JobTrail/)** |
-| **Install on Android** | Open the link in Chrome → menu ⋮ → **Install app** / **Add to Home screen**. It opens full-screen like a normal app and works offline. |
-| **Install on desktop** | In Chrome or Edge, click the install icon in the address bar. |
-| **Offline file** | Download `index.html` and open it in any browser. (Data saved this way stays separate from the online version, so use Backup → Restore to move it.) |
+| **Any browser** | Go to **[https://eronik91.github.io/JobTrail/](https://eronik91.github.io/JobTrail/)** |
+| **Android phone** | Open the link in Chrome → menu ⋮ → **Install app** (or **Add to Home screen**). It opens full-screen like a normal app and works offline. |
+| **iPhone** | Open the link in Safari → Share → **Add to Home Screen**. |
+| **Computer** | In Chrome or Edge, click the install icon in the address bar to get it as a desktop app. |
 
+## How to use
+1. **Add a job.** Tap **Add application** (or the **+** button on your phone). Only the company and job title are required; add the link, salary, contact person and notes if you have them.
+2. **Update its status as you hear back.** Open any job and change its status, or drag its card to another column on the **Board**: Applied → Screening → Interview → Offer. Rejected, No response and Withdrawn are there too.
+3. **Set a next step.** Add something like "Follow-up email" with a due date. It shows on your dashboard and turns red when it's overdue. Tap **Done** when it's finished.
+4. **Log what happens.** In a job's details, add notes for calls, emails or interview feedback. Every status change is recorded automatically, so you can see the full history.
+5. **Set a weekly goal.** In **Settings**, choose how many jobs you want to apply for each week and track your progress on the dashboard.
+6. **Back up your data.** Go to **Settings → Download backup** every week or so and keep the file somewhere safe (Google Drive, email it to yourself, etc.).
 
-## Want a real APK?
-The installed web app already behaves like an app. If you also want an `.apk` file to publish in Releases or on the Play Store, paste your GitHub Pages URL into **pwabuilder.com** → *Package for stores* → **Android**. It generates a signed APK/AAB that wraps this app.
+**Moving to a new phone or computer?** Download a backup on the old one, open JobTrail on the new one, then go to **Settings → Restore** and pick the file.
 
-## Your data
+**Just want to look around first?** Tap **Try with sample data** on the welcome screen. You can delete it anytime in **Settings → Delete all**.
+
+Shortcuts on a computer: `N` new application · `/` search · `Esc` close.
+
+## Your data & privacy
+- No account and no sign-up.
 - It's stored in your browser's local storage on that device only. Nothing is uploaded.
 - Clearing your browser data or uninstalling the browser will erase it, so **back up regularly**. The dashboard reminds you when your last backup is over a week old.
