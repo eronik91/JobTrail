@@ -21,12 +21,7 @@ A simple, private tracker for people looking for work. Log every application, mo
 | **Install on desktop** | In Chrome or Edge, click the install icon in the address bar. |
 | **Offline file** | Download `index.html` and open it in any browser. (Data saved this way stays separate from the online version, so use Backup → Restore to move it.) |
 
-## Host it on GitHub Pages
-1. Create a new public repository, e.g. `jobtrail`.
-2. Upload these files, keeping the same structure:
-   `index.html`, `manifest.webmanifest`, `sw.js`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `README.md` (all in the root, no folders)
-3. Go to **Settings → Pages**. Under "Build and deployment", choose **Deploy from a branch**, branch **main**, folder **/ (root)**, then **Save**.
-4. After a minute your app is live at `https://<your-username>.github.io/jobtrail/`.
+
 
 **When you update `index.html`**, change `VERSION` in `sw.js` (e.g. `jobtrail-v2`) so installed copies pick up the new version.
 
