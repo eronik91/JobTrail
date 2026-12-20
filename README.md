@@ -22,9 +22,6 @@ A simple, private tracker for people looking for work. Log every application, mo
 | **Offline file** | Download `index.html` and open it in any browser. (Data saved this way stays separate from the online version, so use Backup → Restore to move it.) |
 
 
-
-**When you update `index.html`**, change `VERSION` in `sw.js` (e.g. `jobtrail-v2`) so installed copies pick up the new version.
-
 ## Want a real APK?
 The installed web app already behaves like an app. If you also want an `.apk` file to publish in Releases or on the Play Store, paste your GitHub Pages URL into **pwabuilder.com** → *Package for stores* → **Android**. It generates a signed APK/AAB that wraps this app.
 
