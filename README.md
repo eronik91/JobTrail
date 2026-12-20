@@ -4,6 +4,27 @@ A simple, private tracker for people looking for work. Log every application, mo
 
 **No account, no server.** Everything is saved in your own browser and works offline.
 
+**▶ Try it: [https://eronik91.github.io/JobTrail/](https://eronik91.github.io/JobTrail/)**
+
+![JobTrail dashboard](screenshots/desktop-dashboard.png)
+
+## Screenshots
+
+| Applications | Board |
+|---|---|
+| ![Applications list](screenshots/desktop-applications.png) | ![Board view](screenshots/desktop-board.png) |
+| **Details & activity** | **Dark mode** |
+| ![Details panel](screenshots/desktop-details.png) | ![Dark mode](screenshots/desktop-dashboard-dark.png) |
+
+**On mobile**
+
+<p>
+<img src="screenshots/mobile-dashboard.png" width="23%" alt="Mobile dashboard">
+<img src="screenshots/mobile-applications.png" width="23%" alt="Mobile applications">
+<img src="screenshots/mobile-board.png" width="23%" alt="Mobile board">
+<img src="screenshots/mobile-details.png" width="23%" alt="Mobile details">
+</p>
+
 ## Features
 - **Dashboard**: applications sent, in progress, interviews, response rate, weekly goal, 8-week activity chart, pipeline, upcoming follow-ups
 - **Applications list**: search, filter by status, and sort by date, priority, company or next follow-up
@@ -16,7 +37,7 @@ A simple, private tracker for people looking for work. Log every application, mo
 ## Use it
 | Option | How |
 |---|---|
-| **Online (recommended)** | Open the GitHub Pages link. |
+| **Online (recommended)** | Open **[https://eronik91.github.io/JobTrail/](https://eronik91.github.io/JobTrail/)** |
 | **Install on Android** | Open the link in Chrome → menu ⋮ → **Install app** / **Add to Home screen**. It opens full-screen like a normal app and works offline. |
 | **Install on desktop** | In Chrome or Edge, click the install icon in the address bar. |
 | **Offline file** | Download `index.html` and open it in any browser. (Data saved this way stays separate from the online version, so use Backup → Restore to move it.) |

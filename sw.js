@@ -1,5 +1,5 @@
 // JobTrail offline cache. Bump VERSION whenever you update index.html.
-const VERSION = 'jobtrail-v1';
+const VERSION = 'jobtrail-v2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
